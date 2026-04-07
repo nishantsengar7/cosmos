@@ -1,0 +1,16 @@
+{
+  "GAME_WIDTH": 800,
+  "GAME_HEIGHT": 600,
+  "PLAYER_SPEED": 10,
+  "PLAYER_RADIUS": 20,
+  "PROXIMITY_RADIUS": 120,
+  "THROTTLE_MS": 30,
+  "THEME": {
+    "BACKGROUND": "0x0f172a",
+    "GRID": "0x1e293b",
+    "PLAYER_LOCAL": "0x10b981",
+    "PLAYER_REMOTE": "0x3b82f6",
+    "PLAYER_NEARBY": "0xf59e0b",
+    "RADIUS_RING": "0x4f46e5"
+  }
+}

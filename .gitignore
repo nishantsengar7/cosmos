@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+dist/
+.env
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
