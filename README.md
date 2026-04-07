@@ -1,7 +1,7 @@
 # 🌌 Virtual Cosmos
 ### *A place for digital explorers to meet, talk, and discover.*
 
-[**Live Demo ✨**](https://virtual-cosmos-demo-link.com)
+[**Live Demo ✨**](https://cosmos-597a.vercel.app/)
 
 **Virtual Cosmos** isn't just a grid of pixels—it's a high-fidelity playground where I've experimented with real-time social dynamics. Think of it as a digital lounge where your identity is as unique as a robot avatar and your voice only carries to those you're standing next to.
 
@@ -63,4 +63,4 @@ I wanted to keep the code as clean as the UI.
 - **Movement**: Throttled to 30ms to save your network while keeping the visuals crisp.
 - **Architecture**: I used custom React hooks (`useMovement`, `useProximity`) to keep the "game logic" separate from the "rendering logic". 
 
-*Built with passion for my **Spring 2026 Internship Evaluation**.*
+
